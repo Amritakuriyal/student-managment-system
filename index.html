@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+    <meta name="viewport" content ="width=device-width,initial-scale=1.0">
+    <!--Font Awesome Icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <header>Student Registration & Management System</header>
+            <p id ="message"></p>
+            <!--Student Registration Form-->
+            <section class ="form-card">
+                <h2>Student Registration</h2>
+                <form id="studentform">
+                    <div class="input-group">
+                        <i class="fa fa-user"></i>
+                        <input type="text" id="name" placeholder="Student Name" required>
+                    </div>                
+                    <div class="input-group">
+                        <i class="fa fa-book"></i>
+                        <input type="text" id="course" placeholder="Course"required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fa fa-envelope"></i>
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fa fa-phone"></i>
+                        <input type="text" id="phone" placeholder="Phone Number" required>
+                    </div>
+                    <button type="Submit">Add Student</button>
+                </form>
+            </section>
+            <!--Student Table-->
+            <section class="table-card">
+                <h2>Registered Student</h2>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Course</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="studentTableBody"></tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
